@@ -1,0 +1,309 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap');
+
+
+:host {
+  --gold:        #C9962A;
+  --gold-light:  #E8C06A;
+  --gold-pale:   #F5E8C0;
+  --nav-bg:      #0E1F17;
+  --deep-green:  #1A3325;
+  --parchment:   #F7F3EC;
+  --ink:         #0A1510;
+  --muted:       rgba(245, 232, 192, 0.62);
+}
+
+
+
+
+:host ::ng-deep .container-fluid {
+  background-color: #0E1F17;
+  background-image:
+    repeating-linear-gradient(0deg,
+      transparent, transparent 48px,
+      rgba(201, 150, 42, 0.04) 48px,
+      rgba(201, 150, 42, 0.04) 49px),
+    repeating-linear-gradient(90deg,
+      transparent, transparent 80px,
+      rgba(201, 150, 42, 0.025) 80px,
+      rgba(201, 150, 42, 0.025) 81px);
+  min-height: 100vh;
+  padding: 80px 60px !important;
+  position: relative;
+  overflow: hidden;
+}
+
+
+:host ::ng-deep .container-fluid::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 20% 50%,
+    rgba(201, 150, 42, 0.07) 0%,
+    transparent 60%);
+  pointer-events: none;
+}
+
+
+:host ::ng-deep .container-fluid::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg,
+    transparent 0%, #C9962A 8%, #E8C06A 50%, #C9962A 92%, transparent 100%);
+  opacity: 0.7;
+}
+
+
+
+
+:host ::ng-deep .eyebrow-text {
+  display: inline-block;
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 10px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: #C9962A;
+  margin-bottom: 22px;
+  position: relative;
+  padding: 0 20px;
+}
+
+:host ::ng-deep .eyebrow-text::before,
+:host ::ng-deep .eyebrow-text::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 36px;
+  height: 1px;
+}
+
+:host ::ng-deep .eyebrow-text::before {
+  right: 100%;
+  background: linear-gradient(90deg, transparent, #C9962A);
+}
+
+:host ::ng-deep .eyebrow-text::after {
+  left: 100%;
+  background: linear-gradient(90deg, #C9962A, transparent);
+}
+
+
+
+:host ::ng-deep .hero-title {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(52px, 8vw, 96px);
+  font-weight: 600;
+  line-height: 1.0;
+  color: #F5E8C0;
+  margin-bottom: 24px;
+  animation: fadeUp 0.8s ease both;
+}
+
+:host ::ng-deep .hero-title-accent {
+  color: #E8C06A;
+  font-style: italic;
+}
+
+
+
+:host ::ng-deep .hero-subtitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px;
+  color: rgba(245, 232, 192, 0.62);
+  max-width: 460px;
+  line-height: 1.8;
+  margin-bottom: 40px;
+  animation: fadeUp 0.8s 0.2s ease both;
+}
+
+
+
+
+:host ::ng-deep .btn-outline-secondary {
+  font-family: 'Cinzel', Georgia, serif !important;
+  font-size: 10.5px !important;
+  letter-spacing: 2px !important;
+  text-transform: uppercase !important;
+  color: #0A1510 !important;
+  background: linear-gradient(135deg, #E8C06A, #C9962A) !important;
+  border: none !important;
+  padding: 13px 28px !important;
+  border-radius: 2px !important;
+  text-decoration: none !important;
+  transition: all 0.3s ease !important;
+  margin-right: 14px;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+:host ::ng-deep .btn-outline-secondary:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 24px rgba(201, 150, 42, 0.4) !important;
+  color: #0A1510 !important;
+}
+
+:host ::ng-deep .btn-outline-secondary a {
+  position: absolute;
+  inset: 0;
+}
+
+:host ::ng-deep .btn-outline-warning {
+  font-family: 'Cinzel', Georgia, serif !important;
+  font-size: 10.5px !important;
+  letter-spacing: 2px !important;
+  text-transform: uppercase !important;
+  color: #F5E8C0 !important;
+  background: transparent !important;
+  border: 0.5px solid rgba(201, 150, 42, 0.4) !important;
+  padding: 13px 24px !important;
+  border-radius: 2px !important;
+  transition: all 0.3s ease !important;
+  margin-bottom: 40px;
+}
+
+:host ::ng-deep .btn-outline-warning:hover {
+  color: #E8C06A !important;
+  border-color: rgba(201, 150, 42, 0.8) !important;
+  background: rgba(201, 150, 42, 0.08) !important;
+}
+
+
+
+
+:host ::ng-deep .row.gx-5 {
+  padding-top: 16px;
+  border-top: 0.5px solid rgba(201, 150, 42, 0.2);
+  max-width: 400px;
+  margin-bottom: 0;
+}
+
+:host ::ng-deep .row.gx-5 .col {
+  position: relative;
+}
+
+:host ::ng-deep .row.gx-5 .col + .col::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 10px;
+  height: 36px; width: 1px;
+  background: rgba(201, 150, 42, 0.25);
+}
+
+:host ::ng-deep .row.gx-5 .p-3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 13px;
+  color: rgba(245, 232, 192, 0.55);
+  line-height: 1.5;
+  padding: 4px 0 !important;
+  text-align: left;
+}
+
+:host ::ng-deep .row.gx-5 .p-3::first-line {
+  font-size: 32px;
+  font-weight: 600;
+  color: #E8C06A;
+  line-height: 1;
+  letter-spacing: -1px;
+}
+
+
+
+
+:host ::ng-deep .container.text-center {
+  background-color: #F7F3EC;
+  background-image:
+    repeating-linear-gradient(0deg,
+      transparent, transparent 60px,
+      rgba(201, 150, 42, 0.055) 60px,
+      rgba(201, 150, 42, 0.055) 61px);
+  max-width: 100% !important;
+  padding: 80px 60px !important;
+}
+
+
+:host ::ng-deep .col-md-4.text-start h2 {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: clamp(18px, 2.2vw, 26px);
+  font-weight: 500;
+  letter-spacing: 1px;
+  color: #1A3325;
+  line-height: 1.35;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(201, 150, 42, 0.3);
+}
+
+
+:host ::ng-deep .col-md-4.text-start p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 16px;
+  line-height: 1.9;
+  color: rgba(26, 51, 37, 0.75);
+  margin-bottom: 16px;
+}
+
+
+:host ::ng-deep .col-md-4.text-start p strong {
+  font-family: 'Cinzel', serif;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #C9962A;
+  font-weight: 500;
+  text-transform: uppercase;
+
+:host ::ng-deep .col-sm-8 {
+  border-right: 1px solid rgba(201, 150, 42, 0.2);
+  padding-right: 40px !important;
+}
+
+
+
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+
+
+
+@media (max-width: 991px) {
+  :host ::ng-deep .container-fluid {
+    padding: 60px 30px !important;
+    min-height: auto;
+  }
+
+  :host ::ng-deep .container.text-center {
+    padding: 60px 24px !important;
+  }
+
+  :host ::ng-deep .col-sm-8 {
+    border-right: none;
+    border-bottom: 1px solid rgba(201, 150, 42, 0.2);
+    padding-right: 12px !important;
+    padding-bottom: 32px;
+    margin-bottom: 32px;
+  }
+}
+
+@media (max-width: 576px) {
+  :host ::ng-deep .hero-title {
+    font-size: clamp(40px, 12vw, 60px);
+  }
+
+  :host ::ng-deep .btn-outline-secondary,
+  :host ::ng-deep .btn-outline-warning {
+    display: block !important;
+    width: 100%;
+    margin-right: 0 !important;
+    text-align: center;
+  }
+
+  :host ::ng-deep .row.gx-5 {
+    max-width: 100%;
+  }
+}
+}

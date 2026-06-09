@@ -1,0 +1,271 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap');
+
+
+
+:host ::ng-deep .container-fluid {
+  background-color: #0E1F17;
+  background-image:
+    repeating-linear-gradient(0deg,
+      transparent, transparent 48px,
+      rgba(201, 150, 42, 0.04) 48px,
+      rgba(201, 150, 42, 0.04) 49px),
+    repeating-linear-gradient(90deg,
+      transparent, transparent 80px,
+      rgba(201, 150, 42, 0.025) 80px,
+      rgba(201, 150, 42, 0.025) 81px);
+  padding: 80px 60px 70px !important;
+  position: relative;
+  overflow: hidden;
+}
+
+
+:host ::ng-deep .container-fluid::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 30%,
+    rgba(201, 150, 42, 0.08) 0%,
+    transparent 65%);
+  pointer-events: none;
+}
+
+
+:host ::ng-deep .container-fluid::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg,
+    transparent 0%, #C9962A 8%, #E8C06A 50%, #C9962A 92%, transparent 100%);
+  opacity: 0.75;
+}
+
+
+
+
+:host ::ng-deep .hero-title {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(52px, 8vw, 96px);
+  font-weight: 600;
+  line-height: 1.0;
+  color: #F5E8C0;
+  text-align: center;
+  text-transform: capitalize;
+  letter-spacing: 4px;
+  margin-bottom: 48px;
+  position: relative;
+  animation: fadeUp 0.8s ease both;
+}
+
+
+:host ::ng-deep .hero-title::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #C9962A, transparent);
+  margin: 18px auto 0;
+}
+
+
+:host ::ng-deep .hero-title::before {
+  content: '— Our Story —';
+  display: block;
+  font-family: 'Cinzel', serif;
+  font-size: 10px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: #C9962A;
+  font-weight: 400;
+  margin-bottom: 16px;
+  font-style: normal;
+}
+
+
+:host ::ng-deep .container-fluid > .container:first-of-type {
+  max-width: 520px !important;
+  padding-top: 8px;
+  border-top: 0.5px solid rgba(201, 150, 42, 0.2);
+  position: relative;
+  z-index: 1;
+}
+
+:host ::ng-deep .container-fluid > .container:first-of-type .col {
+  position: relative;
+  padding: 0 !important;
+}
+
+
+:host ::ng-deep .container-fluid > .container:first-of-type .col + .col::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 6px;
+  width: 1px; height: 44px;
+  background: rgba(201, 150, 42, 0.25);
+}
+
+:host ::ng-deep .container-fluid > .container:first-of-type .col {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 13px;
+  color: rgba(245, 232, 192, 0.5);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-style: normal;
+  line-height: 1.4;
+  padding: 4px 0 !important;
+}
+
+
+:host ::ng-deep .container-fluid > .container:first-of-type .col::first-line {
+  font-size: 36px;
+  font-weight: 600;
+  color: #E8C06A;
+  letter-spacing: -1px;
+  line-height: 1;
+}
+
+
+
+:host ::ng-deep .container-fluid > .container.text-center:last-of-type {
+  background-color: #F7F3EC;
+  background-image:
+    repeating-linear-gradient(0deg,
+      transparent, transparent 60px,
+      rgba(201, 150, 42, 0.055) 60px,
+      rgba(201, 150, 42, 0.055) 61px);
+  max-width: 100% !important;
+  padding: 80px 60px !important;
+}
+
+
+:host ::ng-deep .container-fluid > .container.text-center:last-of-type .row {
+  margin-bottom: 24px;
+  align-items: stretch;
+}
+
+
+
+:host ::ng-deep .col-md-8,
+:host ::ng-deep .col-6.col-md-4,
+:host ::ng-deep .col-6.col-md-4,
+:host ::ng-deep .col-6 {
+  padding: 12px !important;
+}
+
+
+:host ::ng-deep .container.text-center img {
+  border-radius: 3px;
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  height: 280px !important;
+  border: 0.5px solid rgba(201, 150, 42, 0.2);
+  transition: transform 0.5s ease, box-shadow 0.4s ease;
+}
+
+:host ::ng-deep .container.text-center img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.2);
+}
+
+
+:host ::ng-deep .container.text-center .col-md-8,
+:host ::ng-deep .container.text-center .col-6.col-md-4,
+:host ::ng-deep .container.text-center .col-6 {
+  background: #fff;
+  border: 0.5px solid rgba(201, 150, 42, 0.15);
+  border-radius: 3px;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+  position: relative;
+}
+
+:host ::ng-deep .container.text-center .col-md-8:hover,
+:host ::ng-deep .container.text-center .col-6.col-md-4:hover,
+:host ::ng-deep .container.text-center .col-6:hover {
+  box-shadow: 0 8px 28px rgba(201, 150, 42, 0.12);
+  border-color: rgba(201, 150, 42, 0.4);
+}
+
+
+:host ::ng-deep .container.text-center .col-md-8::before,
+:host ::ng-deep .container.text-center .col-6.col-md-4::before,
+:host ::ng-deep .container.text-center .col-6::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #C9962A, transparent);
+  transform: scaleX(0);
+  transition: transform 0.4s ease;
+  z-index: 2;
+}
+
+:host ::ng-deep .container.text-center .col-md-8:hover::before,
+:host ::ng-deep .container.text-center .col-6.col-md-4:hover::before,
+:host ::ng-deep .container.text-center .col-6:hover::before {
+  transform: scaleX(1);
+}
+
+
+:host ::ng-deep .container.text-center p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15.5px;
+  line-height: 1.85;
+  color: rgba(26, 51, 37, 0.75);
+  text-align: left;
+  padding: 16px 18px 20px;
+  margin: 0;
+  position: relative;
+}
+
+
+:host ::ng-deep .container.text-center p::first-line {
+  font-weight: 600;
+  color: #1A3325;
+  font-size: 16.5px;
+}
+
+
+:host ::ng-deep .container.text-center p::before {
+  content: '';
+  position: absolute;
+  left: 8px; top: 20px; bottom: 20px;
+  width: 2px;
+  background: linear-gradient(180deg, #C9962A, transparent);
+  border-radius: 2px;
+}
+
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+
+@media (max-width: 991px) {
+  :host ::ng-deep .container-fluid {
+    padding: 60px 24px 56px !important;
+  }
+
+  :host ::ng-deep .container-fluid > .container.text-center:last-of-type {
+    padding: 56px 16px !important;
+  }
+
+  :host ::ng-deep .container.text-center img {
+    height: 220px !important;
+  }
+}
+
+@media (max-width: 576px) {
+  :host ::ng-deep .hero-title {
+    font-size: clamp(40px, 13vw, 60px);
+    letter-spacing: 2px;
+  }
+
+  :host ::ng-deep .container.text-center img {
+    height: 180px !important;
+  }
+}

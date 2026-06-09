@@ -1,0 +1,218 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&display=swap');
+
+:root {
+  --gold-primary: #C9962A;
+  --gold-light:   #E8C06A;
+  --gold-pale:    #F5E8C0;
+  --nav-bg:       #0E1F17;
+}
+
+
+:host ::ng-deep .navbar {
+  background-color: #0E1F17 !important;
+  padding: 0 16px;
+  height: 70px;
+  position: relative;
+  border-bottom: none !important;
+
+ 
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent, transparent 34px,
+      rgba(201, 150, 42, 0.04) 34px,
+      rgba(201, 150, 42, 0.04) 35px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent, transparent 60px,
+      rgba(201, 150, 42, 0.025) 60px,
+      rgba(201, 150, 42, 0.025) 61px
+    ) !important;
+}
+
+
+:host ::ng-deep .navbar::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    #C9962A 8%,
+    #E8C06A 50%,
+    #C9962A 92%,
+    transparent 100%
+  );
+  opacity: 0.75;
+}
+
+:host ::ng-deep .navbar::before {
+  content: '';
+  position: absolute;
+  bottom: 3px; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(201, 150, 42, 0.3) 15%,
+    rgba(201, 150, 42, 0.3) 85%,
+    transparent 100%
+  );
+}
+
+
+:host ::ng-deep .navbar-brand img {
+  transition: opacity 0.3s ease;
+}
+:host ::ng-deep .navbar-brand img:hover {
+  opacity: 0.85;
+}
+
+
+:host ::ng-deep .navbar-nav {
+  align-items: center;
+  gap: 0;
+}
+
+
+:host ::ng-deep .nav-item + .nav-item {
+  border-left: 1px solid rgba(201, 150, 42, 0.18);
+}
+
+
+:host ::ng-deep .nav-link {
+  font-family: 'Cinzel', Georgia, serif !important;
+  font-size: 10.5px !important;
+  font-weight: 500 !important;
+  letter-spacing: 2.5px !important;
+  text-transform: uppercase !important;
+  color: rgba(245, 232, 192, 0.72) !important;
+
+  padding: 8px 20px !important;
+  margin: 0 !important;
+  position: relative !important;
+  overflow: hidden;
+
+  transition: color 0.4s ease !important;
+}
+
+
+:host ::ng-deep .nav-link::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg,
+    rgba(201, 150, 42, 0.13) 0%,
+    rgba(201, 150, 42, 0.05) 100%
+  );
+  border: 0.5px solid rgba(201, 150, 42, 0.22);
+  border-radius: 1px;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+
+:host ::ng-deep .nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 3px;
+  left: 50%;
+  transform: translateX(-50%) scale(0);
+  width: 4px; height: 4px;
+  background: #C9962A;
+  border-radius: 50%;
+  box-shadow: 0 0 6px rgba(201, 150, 42, 0.6);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+
+:host ::ng-deep .nav-link:hover {
+  color: #F5E8C0 !important;
+  transform: none !important;
+}
+:host ::ng-deep .nav-link:hover::before {
+  transform: scaleX(1);
+}
+:host ::ng-deep .nav-link:hover::after {
+  transform: translateX(-50%) scale(1);
+}
+
+
+:host ::ng-deep .nav-link.active {
+  color: #E8C06A !important;
+  font-weight: 600 !important;
+}
+:host ::ng-deep .nav-link.active::before {
+  transform: scaleX(1);
+  background: linear-gradient(135deg,
+    rgba(201, 150, 42, 0.18) 0%,
+    rgba(201, 150, 42, 0.08) 100%
+  );
+  border-color: rgba(201, 150, 42, 0.38);
+}
+:host ::ng-deep .nav-link.active::after {
+  transform: translateX(-50%) scale(1);
+  background: #E8C06A;
+}
+
+
+:host ::ng-deep .navbar-toggler {
+  border: 1px solid rgba(201, 150, 42, 0.4) !important;
+  border-radius: 2px !important;
+  transition: all 0.3s ease !important;
+}
+:host ::ng-deep .navbar-toggler:hover {
+  background-color: rgba(201, 150, 42, 0.1) !important;
+}
+:host ::ng-deep .navbar-toggler:focus {
+  box-shadow: 0 0 0 2px rgba(201, 150, 42, 0.25) !important;
+  outline: none !important;
+}
+:host ::ng-deep .navbar-toggler-icon {
+  filter: invert(1) brightness(1.5) sepia(0.3) saturate(1.5) !important;
+}
+
+
+@media (max-width: 991px) {
+  :host ::ng-deep .navbar {
+    height: auto;
+    min-height: 64px;
+  }
+
+  :host ::ng-deep .navbar-collapse {
+    background: linear-gradient(180deg, #0E1F17 0%, #0A1510 100%);
+    border-top: 1px solid rgba(201, 150, 42, 0.2);
+    padding: 12px 0 20px;
+    margin-top: 8px;
+    box-shadow:
+      inset 2px 0 0 rgba(201, 150, 42, 0.12),
+      inset -2px 0 0 rgba(201, 150, 42, 0.12);
+  }
+
+  :host ::ng-deep .nav-item + .nav-item {
+    border-left: none;
+    border-top: 1px solid rgba(201, 150, 42, 0.08);
+  }
+
+  :host ::ng-deep .nav-link {
+    padding: 12px 24px !important;
+    letter-spacing: 2px !important;
+  }
+
+  :host ::ng-deep .nav-link::after {
+    display: none;
+  }
+}
+
+
+:host ::ng-deep .navbar.scrolled {
+  background-color: rgba(14, 31, 23, 0.96) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: background-color 0.4s ease;
+}

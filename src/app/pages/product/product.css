@@ -1,0 +1,155 @@
+
+
+:host ::ng-deep .explore-page {
+  min-height: 100vh !important;
+  background-color: #0E1F17 !important;
+  background-image:
+    linear-gradient(rgba(212, 175, 55, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(212, 175, 55, 0.04) 1px, transparent 1px) !important;
+  background-size: 40px 40px !important;
+  padding: 3rem 2rem 5rem !important;
+}
+
+
+:host ::ng-deep .explore-header {
+  text-align: center !important;
+  margin-bottom: 3rem !important;
+  padding: 0 1rem !important;
+}
+
+:host ::ng-deep .header-rule {
+  height: 1px !important;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(212, 175, 55, 0.6),
+    #D4AF37,
+    rgba(212, 175, 55, 0.6),
+    transparent
+  ) !important;
+  margin: 0.85rem auto !important;
+  max-width: 520px !important;
+}
+
+:host ::ng-deep .header-eyebrow {
+  display: inline-block !important;
+  font-family: 'Cinzel', serif !important;
+  font-size: 0.7rem !important;
+  letter-spacing: 0.35em !important;
+  color: #D4AF37 !important;
+  opacity: 0.75 !important;
+  margin-bottom: 0.6rem !important;
+}
+
+:host ::ng-deep .explore-title {
+  font-family: 'Cinzel', serif !important;
+  font-size: clamp(2rem, 5vw, 3.2rem) !important;
+  font-weight: 700 !important;
+  color: #F5EDD6 !important;
+  letter-spacing: 0.06em !important;
+  margin: 0.4rem 0 !important;
+  text-shadow: 0 2px 18px rgba(212, 175, 55, 0.18) !important;
+}
+
+:host ::ng-deep .explore-subtitle {
+  font-family: 'Cormorant Garamond', serif !important;
+  font-size: 1.1rem !important;
+  font-style: italic !important;
+  color: rgba(245, 237, 214, 0.55) !important;
+  margin-bottom: 0.4rem !important;
+}
+
+
+:host ::ng-deep .explore-controls {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 1rem !important;
+  justify-content: center !important;
+  align-items: center !important;
+  max-width: 760px !important;
+  margin: 0 auto 3rem !important;
+  padding: 1.4rem 1.8rem !important;
+  background: rgba(26, 51, 37, 0.7) !important;
+  border: 1px solid rgba(212, 175, 55, 0.25) !important;
+  border-top: 2px solid rgba(212, 175, 55, 0.55) !important;
+  border-bottom: 2px solid rgba(212, 175, 55, 0.55) !important;
+  backdrop-filter: blur(6px) !important;
+}
+
+:host ::ng-deep .control-group {
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.6rem !important;
+  flex: 1 1 240px !important;
+}
+
+:host ::ng-deep .control-icon {
+  color: #D4AF37 !important;
+  font-size: 1.1rem !important;
+  flex-shrink: 0 !important;
+}
+
+:host ::ng-deep .control-label {
+  font-family: 'Cinzel', serif !important;
+  font-size: 0.65rem !important;
+  letter-spacing: 0.2em !important;
+  color: #D4AF37 !important;
+  opacity: 0.8 !important;
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+}
+
+
+:host ::ng-deep .explorer-input,
+:host ::ng-deep .explorer-select {
+  background: rgba(14, 31, 23, 0.85) !important;
+  border: 1px solid rgba(212, 175, 55, 0.3) !important;
+  border-radius: 0 !important;
+  color: #F5EDD6 !important;
+  font-family: 'Cormorant Garamond', serif !important;
+  font-size: 1rem !important;
+  padding: 0.5rem 0.9rem !important;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease !important;
+  width: 100% !important;
+}
+
+:host ::ng-deep .explorer-input::placeholder {
+  color: rgba(245, 237, 214, 0.35) !important;
+  font-style: italic !important;
+}
+
+:host ::ng-deep .explorer-input:focus,
+:host ::ng-deep .explorer-select:focus {
+  outline: none !important;
+  border-color: #D4AF37 !important;
+  box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.15) !important;
+  background: rgba(14, 31, 23, 0.95) !important;
+}
+
+:host ::ng-deep .explorer-select option {
+  background: #1A3325 !important;
+  color: #F5EDD6 !important;
+}
+
+
+:host ::ng-deep .explore-grid-wrapper {
+  max-width: 1400px !important;
+  margin: 0 auto !important;
+}
+
+
+@media (max-width: 576px) {
+  :host ::ng-deep .explore-page {
+    padding: 2rem 1rem 4rem !important;
+  }
+
+  :host ::ng-deep .explore-controls {
+    flex-direction: column !important;
+    padding: 1.2rem !important;
+  }
+
+  :host ::ng-deep .control-group {
+    flex: 1 1 100% !important;
+    width: 100% !important;
+  }
+}

@@ -1,0 +1,119 @@
+.card{
+  background: rgba(255,255,255,0.1);
+  border-radius: 20px;
+
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+
+
+:host ::ng-deep .card {
+  width: 18rem !important;
+  background: rgba(26, 51, 37, 0.85) !important;
+  border: 1px solid rgba(212, 175, 55, 0.25) !important;
+  border-top: 2px solid rgba(212, 175, 55, 0.55) !important;
+  border-bottom: 2px solid rgba(212, 175, 55, 0.55) !important;
+  border-radius: 0 !important;
+  overflow: hidden !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease !important;
+  backdrop-filter: blur(4px) !important;
+}
+
+:host ::ng-deep .card:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 8px 32px rgba(212, 175, 55, 0.18) !important;
+  border-color: rgba(212, 175, 55, 0.65) !important;
+}
+
+
+:host ::ng-deep .card-img-top {
+  height: 160px !important;
+  object-fit: cover !important;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.3) !important;
+  filter: brightness(0.92) sepia(0.08) !important;
+  transition: filter 0.3s ease !important;
+}
+
+:host ::ng-deep .card:hover .card-img-top {
+  filter: brightness(1) sepia(0) !important;
+}
+
+
+:host ::ng-deep .card-body {
+  background: transparent !important;
+  padding: 1.2rem 1.3rem !important;
+}
+
+
+:host ::ng-deep .card-title {
+  font-family: 'Cinzel', serif !important;
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+  color: #F5EDD6 !important;
+  letter-spacing: 0.06em !important;
+  margin-bottom: 0.9rem !important;
+  padding-bottom: 0.6rem !important;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2) !important;
+}
+
+
+:host ::ng-deep .card-text,
+:host ::ng-deep .card-body p {
+  font-family: 'Cormorant Garamond', serif !important;
+  font-size: 0.95rem !important;
+  color: rgba(245, 237, 214, 0.7) !important;
+  margin-bottom: 0.35rem !important;
+  line-height: 1.5 !important;
+}
+
+:host ::ng-deep .card-body p strong,
+:host ::ng-deep .card-body p::first-word {
+  color: #D4AF37 !important;
+}
+
+
+:host ::ng-deep .btn-primary {
+  display: inline-block !important;
+  margin-top: 1rem !important;
+  padding: 0.45rem 1.1rem !important;
+  background: transparent !important;
+  border: 1px solid rgba(212, 175, 55, 0.5) !important;
+  border-radius: 0 !important;
+  color: #D4AF37 !important;
+  font-family: 'Cinzel', serif !important;
+  font-size: 0.72rem !important;
+  letter-spacing: 0.18em !important;
+  text-decoration: none !important;
+  text-transform: uppercase !important;
+  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+:host ::ng-deep .btn-primary::before {
+  content: '' !important;
+  position: absolute !important;
+  inset: 0 !important;
+  background: #D4AF37 !important;
+  transform: translateX(-100%) !important;
+  transition: transform 0.28s ease !important;
+  z-index: 0 !important;
+}
+
+:host ::ng-deep .btn-primary:hover::before {
+  transform: translateX(0) !important;
+}
+
+:host ::ng-deep .btn-primary span,
+:host ::ng-deep .btn-primary {
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+:host ::ng-deep .btn-primary:hover {
+  color: #0E1F17 !important;
+  border-color: #D4AF37 !important;
+}
