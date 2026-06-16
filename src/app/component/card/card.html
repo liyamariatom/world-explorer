@@ -1,27 +1,27 @@
 <div class="card" style="width: 18rem;">
-  <img [src]="pdtdet.flags.png" class="card-img-top" alt="Country Flag">
+
+  <img
+    [src]="pdtdet?.flags?.png"
+    class="card-img-top"
+    alt="Country Flag">
 
   <div class="card-body">
+
     <h5 class="card-title">
-      {{ pdtdet.name.common }}
+      {{ pdtdet?.name?.common }}
     </h5>
 
     <p class="card-text">
-      Capital: {{ pdtdet.capital?.[0] }}
+      Capital: {{ pdtdet?.capital?.[0] || 'N/A' }}
     </p>
 
-    <p>
-      Region: {{ pdtdet.region }}
-    </p>
-
-    <p>
-      Population: {{ pdtdet.population }}
-    </p>
-
+    
 <a
-  [routerLink]="['/country', pdtdet.cca3]"
+  [routerLink]="['/country', pdtdet.name.common]"
+  [state]="{ country: pdtdet }"
   class="btn btn-primary">
   Visit Virtually
 </a>
   </div>
+
 </div>

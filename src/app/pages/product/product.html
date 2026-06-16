@@ -5,14 +5,17 @@
     <div class="header-rule"></div>
     <span class="header-eyebrow">CARTOGRAPHIC INDEX</span>
     <h1 class="explore-title">Explore the World</h1>
-    <p class="explore-subtitle">Navigate through every nation, territory, and sovereign state</p>
+    <p class="explore-subtitle">
+      Navigate through every nation, territory, and sovereign state
+    </p>
     <div class="header-rule"></div>
   </div>
 
- 
   <div class="explore-controls">
+
     <div class="control-group search-group">
       <span class="control-icon">⊕</span>
+
       <input
         type="text"
         class="form-control explorer-input"
@@ -22,28 +25,49 @@
 
     <div class="control-group filter-group">
       <span class="control-label">REGION</span>
-      <select class="form-select explorer-select" [(ngModel)]="selectedRegion">
+
+      <select
+        class="form-select explorer-select"
+        [(ngModel)]="selectedRegion">
+
         <option value="">All Regions</option>
         <option value="Asia">Asia</option>
         <option value="Europe">Europe</option>
         <option value="Africa">Africa</option>
         <option value="Americas">Americas</option>
         <option value="Oceania">Oceania</option>
+
       </select>
     </div>
+
   </div>
 
+  <h4>Total Countries: {{ countries.length }}</h4>
 
+ 
   <div class="explore-grid-wrapper">
     <div class="container-fluid">
-      <div class="row g-4 justify-content-start">
-        @for(item of data; track item.cca3) {
-          @if(item.name.common.toLowerCase().includes(searchText.toLowerCase())) {
-            <div class="col-12 col-sm-6 col-md-4 col-lg-3">
-              <app-card [pdtdet]="item"></app-card>
-            </div>
-          }
-        }
+      <div class="row g-4">
+
+        <div
+          class="col-12 col-sm-6 col-md-4 col-lg-3"
+          *ngFor="let item of countries">
+
+          <div
+            *ngIf="
+              (!searchText ||
+              item?.name?.common?.toLowerCase().includes(searchText.toLowerCase()))
+              &&
+              (!selectedRegion ||
+              item?.region === selectedRegion)
+            ">
+
+            <app-card [pdtdet]="item"></app-card>
+
+          </div>
+
+        </div>
+
       </div>
     </div>
   </div>

@@ -4,13 +4,10 @@ import { RouterModule } from '@angular/router';
 @Component({
   selector: 'app-card',
   standalone: true,
-  imports: [RouterModule],   
+  imports: [RouterModule],
   templateUrl: './card.html',
   styleUrl: './card.css'
 })
 export class Card {
-
-  @Input()
-  pdtdet: any;
-
+  @Input() pdtdet: any;
 }

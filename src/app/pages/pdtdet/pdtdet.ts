@@ -1,33 +1,25 @@
 import { Component } from '@angular/core';
-import { ActivatedRoute } from '@angular/router';
-import { Fakeapi } from '../../fakeapi';
-import { ChangeDetectorRef } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-pdtdet',
   standalone: true,
-  imports: [],
+  imports: [CommonModule],
   templateUrl: './pdtdet.html',
-  styleUrl: './pdtdet.css'
+    styleUrl: './pdtdet.css'
+
 })
 export class Pdtdet {
 
-  country: any = null;
+  country: any;
 
-  constructor(
-    private route: ActivatedRoute,
-    private api: Fakeapi,
-    private cdr: ChangeDetectorRef
-  ) {}
+  constructor(private router: Router) {}
 
-ngOnInit() {
-  const code = this.route.snapshot.paramMap.get('code');
+  ngOnInit() {
+    this.country = history.state.country;
 
-  this.api.getCountryByCode(code!).subscribe((res: any) => {
-    this.country = Array.isArray(res) ? res[0] : res;
-    this.cdr.detectChanges();
-  });
+    console.log(this.country);
+  }
 
 }
-}
-

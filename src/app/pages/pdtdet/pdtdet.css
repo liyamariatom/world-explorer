@@ -1,151 +1,154 @@
+/* ============================================
+   COUNTRY DETAIL — Cartographic Luxury Theme
+   country-detail.component.css
+   ============================================ */
 
-:host ::ng-deep .container {
-  max-width: 960px !important;
-  background: rgba(26, 51, 37, 0.85) !important;
-  border: 1px solid rgba(212, 175, 55, 0.25) !important;
-  border-top: 2px solid rgba(212, 175, 55, 0.55) !important;
-  border-bottom: 2px solid rgba(212, 175, 55, 0.55) !important;
-  backdrop-filter: blur(6px) !important;
-  padding: 2.5rem !important;
-  margin-top: 4rem !important;
-  margin-bottom: 4rem !important;
-}
-
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap');
 
 :host {
-  display: block !important;
-  min-height: 100vh !important;
-  background-color: #0E1F17 !important;
-  background-image:
-    linear-gradient(rgba(212, 175, 55, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(212, 175, 55, 0.04) 1px, transparent 1px) !important;
-  background-size: 40px 40px !important;
-  padding: 1rem !important;
+  display: block;
+  min-height: 100vh;
+  background-color: #0E1F17;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  color: #E8DFC8;
 }
 
-
-:host ::ng-deep .img-fluid {
-  width: 100% !important;
-  height: 220px !important;
-  object-fit: cover !important;
-  border-radius: 0 !important;
-  border: 1px solid rgba(212, 175, 55, 0.3) !important;
-  border-left: 3px solid rgba(212, 175, 55, 0.6) !important;
-  filter: brightness(0.92) sepia(0.08) !important;
-  transition: filter 0.3s ease !important;
-}
-
-:host ::ng-deep .img-fluid:hover {
-  filter: brightness(1) sepia(0) !important;
-}
-
-
-:host ::ng-deep h1 {
-  font-family: 'Cinzel', serif !important;
-  font-size: clamp(1.6rem, 4vw, 2.6rem) !important;
-  font-weight: 700 !important;
-  color: #F5EDD6 !important;
-  letter-spacing: 0.08em !important;
-  margin-bottom: 1.4rem !important;
-  padding-bottom: 0.8rem !important;
-  border-bottom: 1px solid rgba(212, 175, 55, 0.25) !important;
-  text-shadow: 0 2px 18px rgba(212, 175, 55, 0.15) !important;
-}
-
-
-:host ::ng-deep .col-md-8 p {
-  font-family: 'Cormorant Garamond', serif !important;
-  font-size: 1.05rem !important;
-  color: rgba(245, 237, 214, 0.72) !important;
-  margin-bottom: 0.55rem !important;
-  line-height: 1.6 !important;
-  padding-left: 0.6rem !important;
-  border-left: 2px solid rgba(212, 175, 55, 0.15) !important;
-  transition: border-color 0.2s ease, color 0.2s ease !important;
-}
-
-:host ::ng-deep .col-md-8 p:hover {
-  border-left-color: rgba(212, 175, 55, 0.55) !important;
-  color: rgba(245, 237, 214, 0.95) !important;
-}
-
-
-:host ::ng-deep .col-md-8 p strong {
-  font-family: 'Cinzel', serif !important;
-  font-size: 0.72rem !important;
-  letter-spacing: 0.18em !important;
-  text-transform: uppercase !important;
-  color: #D4AF37 !important;
-  margin-right: 0.4rem !important;
-}
-
-
+/* ── No Country Fallback ── */
 :host ::ng-deep h3 {
-  font-family: 'Cormorant Garamond', serif !important;
-  font-size: 1.3rem !important;
-  font-style: italic !important;
-  color: rgba(245, 237, 214, 0.45) !important;
-  text-align: center !important;
-  margin-top: 5rem !important;
-  letter-spacing: 0.08em !important;
+  font-family: 'Cinzel', serif;
+  color: #C9A84C;
+  text-align: center;
+  padding: 5rem 2rem;
+  font-size: 1.2rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
 }
 
+/* ── Outer Container ── */
+:host ::ng-deep .container.mt-5 {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 4rem 2rem 5rem;
+  text-align: left !important;
+  position: relative;
+}
 
-:host ::ng-deep .btn-success {
-  display: inline-block !important;
-  margin-top: 1.8rem !important;
-  padding: 0.5rem 1.4rem !important;
-  background: transparent !important;
-  border: 1px solid rgba(212, 175, 55, 0.5) !important;
-  border-radius: 0 !important;
-  color: #D4AF37 !important;
+/* ── Top accent line ── */
+:host ::ng-deep .container.mt-5::before {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 2px;
+  background: #C9A84C;
+  margin-bottom: 3rem;
+}
+
+/* ── Flag ── */
+:host ::ng-deep img[alt="Flag"] {
+  display: block;
+  width: 260px !important;
+  height: auto;
+  border: 1px solid #C9A84C40;
+  outline: 1px solid #C9A84C20;
+  outline-offset: 6px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5);
+  margin: 0 0 2.5rem 0 !important;
+  filter: saturate(0.9);
+}
+
+/* ── Country Name ── */
+:host ::ng-deep .container.mt-5 h1 {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 700;
+  color: #E8DFC8;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0 0 0.4rem;
+  line-height: 1.1;
+}
+
+/* ── Gold underline beneath title ── */
+:host ::ng-deep .container.mt-5 h1::after {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(to right, #C9A84C, transparent);
+  margin-top: 1rem;
+  margin-bottom: 1.8rem;
+}
+
+/* ── Meta Row (Capital, Population, etc.) ── */
+:host ::ng-deep .container.mt-5 p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.05rem;
+  font-weight: 300;
+  color: #B8AA8A;
+  letter-spacing: 0.04em;
+  line-height: 2;
+  margin: 0;
+  border-left: 2px solid #C9A84C30;
+  padding-left: 1.2rem;
+}
+
+:host ::ng-deep .container.mt-5 p strong {
+  font-family: 'Cinzel', serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #C9A84C;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-right: 0.5rem;
+}
+
+/* ── Divider before action buttons ── */
+:host ::ng-deep .container.mt-5::after {
+  content: '◆';
+  display: block;
+  text-align: left;
+  color: #C9A84C40;
+  font-size: 0.7rem;
+  margin: 3rem 0 2rem;
+  letter-spacing: 0.3em;
+}
+
+/* ── Action Buttons ── */
+:host ::ng-deep a.btn {
   font-family: 'Cinzel', serif !important;
-  font-size: 0.72rem !important;
-  letter-spacing: 0.18em !important;
-  text-decoration: none !important;
+  font-size: 0.68rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.22em !important;
   text-transform: uppercase !important;
-  position: relative !important;
-  overflow: hidden !important;
-  transition: color 0.28s ease, border-color 0.28s ease !important;
+  text-decoration: none !important;
+  padding: 0.75rem 1.8rem !important;
+  border-radius: 0 !important;
+  transition: all 0.25s ease !important;
+  display: inline-block !important;
 }
 
-:host ::ng-deep .btn-success::before {
-  content: '' !important;
-  position: absolute !important;
-  inset: 0 !important;
-  background: #D4AF37 !important;
-  transform: translateX(-100%) !important;
-  transition: transform 0.28s ease !important;
-  z-index: 0 !important;
-}
-
-:host ::ng-deep .btn-success:hover::before {
-  transform: translateX(0) !important;
-}
-
-:host ::ng-deep .btn-success:hover {
+/* Wikipedia — Gold filled */
+:host ::ng-deep a.btn-success {
+  background: #C9A84C !important;
   color: #0E1F17 !important;
-  border-color: #D4AF37 !important;
+  border: 1px solid #C9A84C !important;
 }
 
-:host ::ng-deep .btn-success span {
-  position: relative !important;
-  z-index: 1 !important;
+:host ::ng-deep a.btn-success:hover {
+  background: transparent !important;
+  color: #C9A84C !important;
+  border-color: #C9A84C !important;
 }
 
+/* Google Maps — Ghost */
+:host ::ng-deep a.btn-primary {
+  background: transparent !important;
+  color: #C9A84C !important;
+  border: 1px solid #C9A84C60 !important;
+}
 
-@media (max-width: 768px) {
-  :host ::ng-deep .container {
-    padding: 1.5rem 1rem !important;
-    margin-top: 2rem !important;
-  }
-
-  :host ::ng-deep .img-fluid {
-    height: 180px !important;
-    margin-bottom: 1.5rem !important;
-  }
-
-  :host ::ng-deep h1 {
-    margin-top: 0.5rem !important;
-  }
+:host ::ng-deep a.btn-primary:hover {
+  background: #C9A84C10 !important;
+  border-color: #C9A84C !important;
+  color: #E8DFC8 !important;
 }

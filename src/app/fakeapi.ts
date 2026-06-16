@@ -1,23 +1,16 @@
-import { HttpClient } from '@angular/common/http';
 import { Injectable } from '@angular/core';
+import { HttpClient } from '@angular/common/http';
 
 @Injectable({
   providedIn: 'root'
 })
-export class Fakeapi {
+export class CountryService {
+
+  private url = 'https://countriesnow.space/api/v0.1/countries';
 
   constructor(private http: HttpClient) {}
 
-  
   getCountries() {
-    return this.http.get(
-      'https://restcountries.com/v3.1/all?fields=name,flags,capital,region,population,cca3,maps'
-    );
-  }
-
-  getCountryByCode(code: string) {
-    return this.http.get(
-      `https://restcountries.com/v3.1/alpha/${code}`
-    );
+    return this.http.get(this.url);
   }
 }

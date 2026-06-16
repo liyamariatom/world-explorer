@@ -1,51 +1,47 @@
-@if (country) {
+<div *ngIf="country">
 
-<div class="container mt-5">
-  <div class="row">
+  <div class="container mt-5 text-center">
 
-    <div class="col-md-4">
-      <img
-        [src]="country.flags.png"
-        class="img-fluid rounded"
-        alt="Country Flag">
-    </div>
+    <img
+      [src]="country.flags?.png"
+      width="250"
+      alt="Flag">
 
-    <div class="col-md-8">
+    <h1>{{ country.name?.common }}</h1>
 
-      <h1>{{ country.name.common }}</h1>
+    <p>
+      <strong>Capital:</strong>
+      {{ country.capital?.[0] || 'N/A' }}
+    </p>
 
-      <p><strong>Capital:</strong> {{ country.capital?.[0] || 'N/A' }}</p>
-
-      <p><strong>Region:</strong> {{ country.region }}</p>
-
-      <p><strong>Population:</strong> {{ country.population }}</p>
-
-      <p><strong>Area:</strong> {{ country.area }} km²</p>
-
-      <p><strong>Timezone:</strong> {{ country.timezones?.[0] }}</p>
-
-    </div>
+    
 
   </div>
+
 </div>
 
-} @else {
+<div *ngIf="!country">
+  <h3>No country data found.</h3>
+</div>
 
-<h3>Loading country details...</h3>
 
-}
 
 
 
 <a
-  [href]="country.maps.googleMaps"
+  [href]="'https://en.wikipedia.org/wiki/' + country.name.common"
   target="_blank"
-  class="btn btn-success">
-  View on Map
+  class="btn btn-success me-2">
+  Read on Wikipedia
 </a>
 
 
 
+<a
+  [href]="'https://www.google.com/maps?q=' + country.lat + ',' + country.long"
+  target="_blank"
+  class="btn btn-primary">
+  View on Map
+</a>
 
 
- 
